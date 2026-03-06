@@ -1,0 +1,10 @@
+click
+rich
+pytest
+graphviz
+python-graphviz
+pydot
+networkx
+matplotlib
+pillow
+python-pptx

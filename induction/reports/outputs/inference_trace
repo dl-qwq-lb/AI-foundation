@@ -1,0 +1,24 @@
+digraph inference_trace {
+	rankdir=LR
+	"f_哺乳动物" [label="哺乳动物" shape=oval]
+	"f_奶" [label="奶" fillcolor=lightgrey shape=oval style=filled]
+	"f_暗斑点" [label="暗斑点" fillcolor=lightgrey shape=oval style=filled]
+	"f_有蹄类动物" [label="有蹄类动物" shape=oval]
+	"f_蹄" [label="蹄" fillcolor=lightgrey shape=oval style=filled]
+	"f_长脖子" [label="长脖子" fillcolor=lightgrey shape=oval style=filled]
+	"f_长腿" [label="长腿" fillcolor=lightgrey shape=oval style=filled]
+	"f_长颈鹿" [label="长颈鹿" shape=oval]
+	r_r2 [label="r2\n→ 哺乳动物\n(p=0)" fillcolor=white shape=box style="rounded,filled"]
+	"f_奶" -> r_r2
+	r_r2 -> "f_哺乳动物" [color=blue]
+	r_r7 [label="r7\n→ 有蹄类动物\n(p=0)" fillcolor=white shape=box style="rounded,filled"]
+	"f_哺乳动物" -> r_r7
+	"f_蹄" -> r_r7
+	r_r7 -> "f_有蹄类动物" [color=blue]
+	r_r11 [label="r11\n→ 长颈鹿\n(p=0)" fillcolor=white shape=box style="rounded,filled"]
+	"f_有蹄类动物" -> r_r11
+	"f_长脖子" -> r_r11
+	"f_长腿" -> r_r11
+	"f_暗斑点" -> r_r11
+	r_r11 -> "f_长颈鹿" [color=blue]
+}

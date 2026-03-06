@@ -1,0 +1,2 @@
+测试准确率: 99.04%
+模型路径: D:\PythonProgram\AI-foundation\mnist\models\lenet5_mnist.pth

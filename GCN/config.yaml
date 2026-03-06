@@ -1,0 +1,36 @@
+# config.yaml 示例
+experiment:
+  name: gcn_cora_experiment
+  mode: all  # all, train, test, visualize
+  base_dir: experiments
+
+data:
+  data_dir: data
+  use_library: true
+  normalize_features: true
+  normalize_adj: true
+
+model:
+  hidden_dims: [128, 64, 32]
+  dropout: 0.8
+  activation: relu
+  use_bias: true
+  residual: true
+
+training:
+  epochs: 500
+  optimizer:
+    name: adam
+    lr: 0.001
+    weight_decay: 0.001
+  scheduler:
+    type: plateau
+    factor: 0.5
+    patience: 20
+  early_stopping:
+    patience: 20
+    min_delta: 0.001
+
+system:
+  device: cpu  # 自动检测: cuda, cpu
+  seed: 42
